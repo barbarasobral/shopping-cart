@@ -75,3 +75,7 @@
     color: white;
     width: fit-content;
 }
+
+.continuar-comprando a:hover {
+    background: rgb(44, 75, 214);
+}
